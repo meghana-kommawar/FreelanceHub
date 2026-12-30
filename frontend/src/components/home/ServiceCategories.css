@@ -1,0 +1,111 @@
+.service-categories {
+  background: var(--color-white);
+}
+
+.service-categories__grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--card-gap);
+}
+
+.service-card {
+  display: flex;
+  min-height: 15rem;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: clamp(1.25rem, 2vw, 1.75rem);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  background: var(--color-white);
+  box-shadow: 0 6px 22px rgb(16 63 56 / 5%);
+  transition:
+    transform var(--transition-standard),
+    border-color var(--transition-standard),
+    box-shadow var(--transition-standard);
+}
+
+.service-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--color-primary);
+  box-shadow: var(--shadow-soft);
+}
+
+.service-card__icon {
+  display: grid;
+  width: 3.25rem;
+  height: 3.25rem;
+  flex: 0 0 auto;
+  place-items: center;
+  margin-bottom: var(--space-5);
+  border-radius: 1rem;
+  color: var(--color-primary);
+}
+
+.service-card__icon--mint {
+  background: #d1fae5;
+}
+
+.service-card__icon--blue {
+  color: #2563a6;
+  background: #dbeafe;
+}
+
+.service-card__icon--purple {
+  color: #6d4bb3;
+  background: #ede9fe;
+}
+
+.service-card__icon--peach {
+  color: #a95428;
+  background: #ffedd5;
+}
+
+.service-card__icon--pink {
+  color: #a43d73;
+  background: #fce7f3;
+}
+
+.service-card__title {
+  margin-bottom: var(--space-2);
+  font-size: clamp(1.25rem, 1.7vw, 1.5rem);
+  line-height: 1.2;
+}
+
+.service-card__description {
+  margin-bottom: 0;
+  color: var(--color-paragraph);
+  font-size: clamp(1rem, 1.15vw, 1.125rem);
+  line-height: 1.5;
+}
+
+.home-section__action {
+  display: flex;
+  justify-content: center;
+  margin-top: var(--section-content-gap);
+}
+
+@media (max-width: 900px) {
+  .service-categories__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 540px) {
+  .service-categories__grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .service-card {
+    min-height: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .service-card {
+    transition: none;
+  }
+
+  .service-card:hover {
+    transform: none;
+  }
+}

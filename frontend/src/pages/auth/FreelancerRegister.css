@@ -1,0 +1,281 @@
+html:has(.auth-page[data-role="freelancer"]),
+body:has(.auth-page[data-role="freelancer"]) {
+  min-width: 0;
+}
+
+.auth-page[data-role="freelancer"] {
+  min-width: 0;
+  width: auto;
+}
+
+.auth-page[data-role="freelancer"] .auth-container {
+  grid-template-columns: minmax(0, 0.82fr) minmax(0, 1.18fr);
+  gap: clamp(1.25rem, 2.4vw, 2.25rem);
+}
+
+.auth-page[data-role="freelancer"] .auth-form-section {
+  min-width: 0;
+}
+
+.auth-page[data-role="freelancer"] .auth-form-card {
+  position: relative;
+  width: min(100%, 720px);
+  max-width: 720px;
+  overflow: visible;
+  padding: 30px;
+  border-radius: 20px;
+}
+
+.auth-page[data-role="freelancer"] .auth-form-card__heading {
+  margin-bottom: 20px;
+}
+
+.auth-page[data-role="freelancer"] .auth-form-title {
+  font-size: 32px;
+}
+
+.auth-page[data-role="freelancer"] .auth-illustration h1 {
+  max-width: 22ch;
+}
+
+.auth-page[data-role="freelancer"] .auth-label {
+  font-size: 18px;
+}
+
+.auth-page[data-role="freelancer"] .auth-input {
+  height: 48px;
+  font-size: 17px;
+}
+
+.auth-page[data-role="freelancer"] .auth-submit-button {
+  min-height: 48px;
+  font-size: 18px;
+}
+
+.freelancer-register-form__grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  row-gap: 10px;
+}
+
+.freelancer-register-skills-field {
+  position: relative;
+}
+
+.freelancer-register-skills-field .client-register-input-wrap {
+  z-index: 2;
+}
+
+.freelancer-register-skill-options {
+  position: absolute;
+  z-index: 4;
+  top: calc(100% + 0.25rem);
+  right: 0;
+  left: 0;
+  display: grid;
+  max-height: 13rem;
+  overflow: auto;
+  padding: 0.3rem;
+  border: 1px solid #dcece6;
+  border-radius: 10px;
+  background: #fff;
+  box-shadow: 0 10px 24px rgb(16 63 56 / 13%);
+}
+
+.freelancer-register-skill-options button {
+  display: flex;
+  min-height: 2.25rem;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.4rem 0.6rem;
+  border: 0;
+  border-radius: 6px;
+  color: #103f38;
+  background: #fff;
+  cursor: pointer;
+  font-family: "Times New Roman", Times, serif;
+  font-size: 1rem;
+  text-align: left;
+}
+
+.freelancer-register-skill-options button:hover {
+  color: #04765f;
+  background: #effaf4;
+}
+
+.freelancer-register-skill-tags {
+  display: flex;
+  min-height: 1.75rem;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem;
+  margin-top: 0.15rem;
+  padding: 0.15rem 0;
+}
+
+.freelancer-register-skill-tag {
+  display: inline-flex;
+  min-height: 1.9rem;
+  align-items: center;
+  gap: 0.2rem;
+  padding: 0.2rem 0.25rem 0.2rem 0.65rem;
+  border: 1px solid #c8e8d5;
+  border-radius: 999px;
+  color: #075e49;
+  background: #eaf8f0;
+  font-size: 0.9rem;
+  line-height: 1.2;
+}
+
+.freelancer-register-skill-tag button {
+  display: grid;
+  width: 1.35rem;
+  height: 1.35rem;
+  place-items: center;
+  border: 0;
+  border-radius: 50%;
+  color: #075e49;
+  background: transparent;
+  cursor: pointer;
+}
+
+.freelancer-register-skill-tag button:hover {
+  background: #d3efdf;
+}
+
+.freelancer-register-skill-empty {
+  color: #697b73;
+  font-size: 0.9rem;
+}
+
+.freelancer-register-success h3 {
+  margin: 0 0 0.5rem;
+  color: #103f38;
+  font-family: "Times New Roman", Times, serif;
+  font-size: 1.35rem;
+}
+
+.freelancer-register-approval-status {
+  display: inline-block;
+  margin: 0.3rem 0 0.6rem;
+  padding: 0.45rem 0.8rem;
+  border: 1px solid #c8e8d5;
+  border-radius: 999px;
+  color: #075e49;
+  background: #eaf8f0;
+}
+
+.freelancer-register-unpersisted-links {
+  display: grid;
+  justify-items: center;
+  gap: 0.25rem;
+  margin: 0.25rem 0 0.7rem;
+  color: #5b7068;
+  font-size: 0.9rem;
+}
+
+.freelancer-register-unpersisted-links strong {
+  color: #644d16;
+}
+
+.freelancer-register-unpersisted-links a {
+  color: #04765f;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.freelancer-register-success > .auth-submit-button {
+  text-decoration: none;
+}
+
+@media (max-height: 800px) and (min-width: 761px) {
+  .auth-page[data-role="freelancer"] .auth-form-card {
+    padding: 24px;
+  }
+
+  .auth-page[data-role="freelancer"] .auth-form-card__heading {
+    margin-bottom: 14px;
+  }
+}
+
+@media (min-width: 901px) and (max-height: 950px) {
+  .freelancer-register-form__grid {
+    row-gap: 4px;
+  }
+
+  .auth-page[data-role="freelancer"] .client-register-form .client-register-submit {
+    margin-top: 10px;
+  }
+}
+
+@media (min-width: 761px) and (max-width: 1000px) {
+  .auth-page[data-role="freelancer"] .auth-container {
+    grid-template-columns: minmax(0, 0.68fr) minmax(0, 1.32fr);
+    gap: 1rem;
+  }
+
+  .auth-page[data-role="freelancer"] .auth-form-card {
+    padding: 24px;
+  }
+}
+
+@media (min-width: 761px) and (max-width: 900px) {
+  .freelancer-register-form__grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .freelancer-register-form__grid .client-register-field--full {
+    grid-column: auto;
+  }
+}
+
+@media (max-width: 760px) {
+  .auth-page[data-role="freelancer"] .auth-container {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .auth-page[data-role="freelancer"] .auth-form-card {
+    padding: 24px;
+  }
+}
+
+@media (max-width: 520px) {
+  .auth-page[data-role="freelancer"] .auth-form-card {
+    padding: 22px;
+  }
+
+  .freelancer-register-form__grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .freelancer-register-form__grid .client-register-field--full {
+    grid-column: auto;
+  }
+}
+
+@media (max-width: 380px) {
+  .auth-page[data-role="freelancer"] {
+    padding-right: 0.75rem;
+    padding-left: 0.75rem;
+  }
+
+  .auth-page[data-role="freelancer"] .auth-header {
+    gap: 0.4rem;
+  }
+
+  .auth-page[data-role="freelancer"] .auth-header__brand {
+    gap: 0.3rem;
+    font-size: 1.15rem;
+  }
+
+  .auth-page[data-role="freelancer"] .auth-header__brand-mark {
+    width: 1.9rem;
+    height: 1.9rem;
+  }
+
+  .auth-page[data-role="freelancer"] .auth-header__back {
+    gap: 0.25rem;
+    padding: 0.3rem 0.4rem;
+    font-size: 0.82rem;
+  }
+}

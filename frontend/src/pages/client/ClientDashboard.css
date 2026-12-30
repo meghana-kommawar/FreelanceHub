@@ -1,0 +1,133 @@
+.client-dashboard,
+.client-dashboard * {
+  box-sizing: border-box;
+}
+
+.client-dashboard {
+  min-height: 100vh;
+  min-height: 100dvh;
+  padding: 1.25rem clamp(1rem, 4vw, 3.5rem);
+  color: #103f38;
+  background:
+    radial-gradient(ellipse at 9% 0%, rgb(209 250 229 / 54%), transparent 32rem),
+    #f0fdf9;
+  font-family: "Times New Roman", Times, serif;
+}
+
+.client-dashboard__header {
+  display: flex;
+  width: min(100%, 78rem);
+  min-height: 3.25rem;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin: 0 auto;
+}
+
+.client-dashboard__brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  color: #103f38;
+  font-size: clamp(1.35rem, 2vw, 1.7rem);
+  font-weight: 700;
+}
+
+.client-dashboard__brand > span {
+  display: grid;
+  width: 2.35rem;
+  height: 2.35rem;
+  place-items: center;
+  border-radius: 0.75rem;
+  color: #fff;
+  background: #04765f;
+}
+
+.client-dashboard__logout {
+  display: inline-flex;
+  min-height: 2.7rem;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  padding: 0.5rem 0.9rem;
+  border: 1px solid #dcece6;
+  border-radius: 999px;
+  color: #04765f;
+  background: #fff;
+  cursor: pointer;
+  font-weight: 700;
+  transition:
+    border-color 160ms ease,
+    color 160ms ease,
+    transform 160ms ease;
+}
+
+.client-dashboard__logout:hover:not(:disabled) {
+  transform: translateY(-1px);
+  border-color: #04765f;
+  color: #065f46;
+}
+
+.client-dashboard__logout:disabled {
+  cursor: wait;
+  opacity: 0.7;
+}
+
+.client-dashboard__content {
+  width: min(100%, 78rem);
+  margin: clamp(4rem, 12vh, 8rem) auto 0;
+  padding: clamp(1.5rem, 4vw, 3rem);
+  border: 1px solid #dcece6;
+  border-radius: 1.25rem;
+  background: #fff;
+  box-shadow: 0 16px 42px rgb(16 63 56 / 8%);
+}
+
+.client-dashboard__eyebrow {
+  margin-bottom: 0.6rem;
+  color: #04765f;
+  font-size: 0.95rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.client-dashboard__content h1 {
+  margin-bottom: 0.7rem;
+  color: #103f38;
+  font-size: clamp(2rem, 4vw, 3rem);
+  line-height: 1.15;
+}
+
+.client-dashboard__intro {
+  max-width: 40rem;
+  margin-bottom: 0;
+  color: #475569;
+  font-size: 1.1rem;
+}
+
+.client-dashboard__error {
+  margin: 1rem 0 0;
+  padding: 0.7rem 0.8rem;
+  border: 1px solid #efc6c3;
+  border-radius: 8px;
+  color: #982b24;
+  background: #fff5f4;
+}
+
+@media (max-width: 520px) {
+  .client-dashboard__content {
+    margin-top: 3rem;
+  }
+
+  .client-dashboard__logout {
+    min-height: 2.45rem;
+    padding: 0.4rem 0.65rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .client-dashboard__logout {
+    transition: none;
+  }
+}

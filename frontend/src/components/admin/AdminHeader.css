@@ -1,0 +1,39 @@
+.admin-header {
+  position: sticky;
+  z-index: 40;
+  top: 0;
+  display: flex;
+  height: 82px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0 1.25rem;
+  border-bottom: 1px solid #e2e8f0;
+  background: rgb(255 255 255 / 96%);
+  box-shadow: 0 4px 14px rgb(16 63 56 / 4%);
+}
+.admin-header__left,
+.admin-header__right,
+.admin-header__profile { display: flex; align-items: center; }
+.admin-header__left { gap: 0.75rem; }
+.admin-header__toggle,
+.admin-header__icon { display: grid; width: 40px; height: 40px; place-items: center; border: 1px solid #e2e8f0; border-radius: 9px; color: #04765f; background: #fff; cursor: pointer; }
+.admin-header__icon { position: relative; }
+.admin-header__badge { position: absolute; top: -7px; right: -7px; display: grid; min-width: 20px; height: 20px; padding: 0 4px; place-items: center; border: 2px solid #fff; border-radius: 999px; color: #fff; background: #04765f; font-size: 0.68rem; font-weight: 700; }
+.admin-header__breadcrumbs { color: #94a3b8; font-size: 0.78rem; }
+.admin-header h1 { margin: 0.12rem 0 0; color: #103f38; font-size: 1.35rem; }
+.admin-header__right { gap: 0.65rem; color: #64748b; font-size: 0.9rem; }
+.admin-header__profile-wrap { position: relative; }
+.admin-header__profile { gap: 0.5rem; min-height: 44px; border: 0; color: #103f38; background: transparent; font-family: inherit; cursor: pointer; }
+.admin-header__avatar { display: grid; width: 38px; height: 38px; place-items: center; border-radius: 50%; color: #fff; background: #04765f; font-weight: 700; }
+.admin-header__name { max-width: 120px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.admin-header__menu { position: absolute; top: calc(100% + 0.4rem); right: 0; width: 170px; padding: 0.4rem; border: 1px solid #e2e8f0; border-radius: 10px; background: #fff; box-shadow: 0 12px 28px rgb(16 63 56 / 12%); }
+.admin-header__menu button { width: 100%; padding: 0.65rem 0.7rem; border: 0; border-radius: 7px; color: #475569; background: transparent; text-align: left; font-family: inherit; cursor: pointer; }
+.admin-header__menu button:hover { color: #04765f; background: #f0faf5; }
+
+@media (max-width: 700px) {
+  .admin-header { height: 72px; padding: 0 1rem; }
+  .admin-header__right time { display: none; }
+  .admin-header__name { display: none; }
+  .admin-header__icon { display: grid; }
+}

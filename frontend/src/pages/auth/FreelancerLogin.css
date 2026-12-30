@@ -1,0 +1,105 @@
+.auth-page[data-role="freelancer-login"] .auth-form-card {
+  width: min(100%, 520px);
+  padding: clamp(1.45rem, 2.4vw, 2rem);
+}
+
+.auth-page[data-role="freelancer-login"] .auth-form-card__heading {
+  margin-bottom: 1rem;
+}
+
+.auth-page[data-role="freelancer-login"] .auth-illustration__visual {
+  min-height: clamp(12rem, 25vh, 18rem);
+}
+
+.auth-page[data-role="freelancer-login"] .auth-illustration::before {
+  top: 1.5rem;
+  right: 1.5rem;
+  width: 12rem;
+}
+
+.auth-page[data-role="freelancer-login"] .auth-illustration::after {
+  bottom: 1.5rem;
+  left: 1.5rem;
+  width: 13rem;
+}
+
+.freelancer-login-footer {
+  margin-top: 1rem;
+}
+
+.freelancer-login-status {
+  display: grid;
+  justify-items: center;
+  gap: 0.7rem;
+  padding: 0.4rem 0 0;
+  text-align: center;
+}
+
+.freelancer-login-status__icon {
+  display: grid;
+  width: 3.5rem;
+  height: 3.5rem;
+  place-items: center;
+  border-radius: 50%;
+  color: #04765f;
+  background: #d1fae5;
+}
+
+.freelancer-login-status .auth-form-title {
+  margin: 0;
+  font-size: clamp(1.55rem, 2.2vw, 1.9rem);
+}
+
+.freelancer-login-status > p {
+  margin: 0;
+  color: #475569;
+  font-size: 1rem;
+  line-height: 1.45;
+}
+
+.freelancer-login-status__actions {
+  display: grid;
+  width: 100%;
+  justify-items: center;
+  gap: 0.7rem;
+  margin-top: 0.35rem;
+}
+
+.freelancer-login-status__actions .client-login-submit {
+  width: 100%;
+}
+
+@media (max-height: 800px) and (min-width: 761px) {
+  .auth-page[data-role="freelancer-login"] .auth-form-card {
+    padding: 1.35rem;
+  }
+
+  .auth-page[data-role="freelancer-login"] .auth-form-card__heading {
+    margin-bottom: 0.8rem;
+  }
+
+  .freelancer-login-footer {
+    margin-top: 0.7rem;
+  }
+}
+
+@media (max-width: 760px) {
+  .auth-page[data-role="freelancer-login"] .auth-illustration {
+    min-height: auto;
+    padding: 1.1rem 1.25rem;
+  }
+
+  .auth-page[data-role="freelancer-login"] .auth-illustration__visual {
+    min-height: 10rem;
+  }
+}
+
+@media (max-width: 520px) {
+  .auth-page[data-role="freelancer-login"] .auth-form-card {
+    padding: 1.25rem;
+  }
+
+  .auth-page[data-role="freelancer-login"] .auth-form-title {
+    font-size: 1.7rem;
+  }
+}
